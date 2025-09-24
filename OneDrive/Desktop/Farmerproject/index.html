@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmers Value-Added Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Farmers Value-Added Platform</h1>
+        <nav>
+            <button onclick="showSection('home')">Home</button>
+            <button onclick="showSection('farmer')">Farmer Dashboard</button>
+            <button onclick="showSection('buyer')">Buyer Dashboard</button>
+            <button onclick="showSection('admin')">Admin Dashboard</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="hero">
+                <h2>Empowering Farmers Worldwide</h2>
+                <p>Turn your crops into valuable products and reach global buyers!</p>
+                <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce" alt="Farm" />
+            </div>
+        </section>
+
+        <!-- Farmer Dashboard -->
+        <section id="farmer" class="section">
+            <h2>Farmer Dashboard</h2>
+            <form id="productForm">
+                <input type="text" id="productName" placeholder="Product Name" required>
+                <input type="number" id="productPrice" placeholder="Price ($)" required>
+                <button type="submit">Add Product</button>
+            </form>
+            <h3>Your Products:</h3>
+            <ul id="productList" class="product-list"></ul>
+        </section>
+
+        <!-- Buyer Dashboard -->
+        <section id="buyer" class="section">
+            <h2>Buyer Dashboard</h2>
+            <h3>Available Products:</h3>
+            <ul id="buyerProductList" class="product-list"></ul>
+        </section>
+
+        <!-- Admin Dashboard -->
+        <section id="admin" class="section">
+            <h2>Admin Dashboard</h2>
+            <h3>Manage Users:</h3>
+            <ul id="userList" class="product-list"></ul>
+            <p style="margin-top:1rem;">*Admin can manage users here (placeholder functionality)</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Farmers Value-Added Platform. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
